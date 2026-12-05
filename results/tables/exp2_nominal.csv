@@ -1,0 +1,73 @@
+Case,Controller,Metric,Value
+1,SMC,Surge RMS error (m/s),0.1749
+1,SMC,Yaw RMS error (rad/s),0.0146
+1,SMC,Surge settling time (s),1.03
+1,SMC,Yaw settling time (s),0.17
+1,SMC,Surge overshoot (%),0.0
+1,SMC,Yaw overshoot (%),0.0
+1,SMC,Final surge error (m/s),-0.0
+1,SMC,Final yaw error (rad/s),0.0
+1,SMC,Peak surge force (N),42.4655
+1,SMC,Peak yaw moment (N m),12.0052
+1,SMC,Control effort (N^2 s),6987.1245
+1,SMC,Time at thrust limit (s),0.0
+1,PID,Surge RMS error (m/s),0.2136
+1,PID,Yaw RMS error (rad/s),0.0295
+1,PID,Surge settling time (s),4.24
+1,PID,Yaw settling time (s),3.4
+1,PID,Surge overshoot (%),2.5499
+1,PID,Yaw overshoot (%),16.7337
+1,PID,Final surge error (m/s),0.0
+1,PID,Final yaw error (rad/s),-0.0
+1,PID,Peak surge force (N),26.9684
+1,PID,Peak yaw moment (N m),3.86
+1,PID,Control effort (N^2 s),6686.6994
+1,PID,Time at thrust limit (s),0.0
+2,SMC,Surge RMS error (m/s),0.043
+2,SMC,Yaw RMS error (rad/s),0.0084
+2,SMC,Surge settling time (s),0.52
+2,SMC,Yaw settling time (s),0.14
+2,SMC,Surge overshoot (%),0.0
+2,SMC,Yaw overshoot (%),0.0
+2,SMC,Final surge error (m/s),0.0
+2,SMC,Final yaw error (rad/s),0.0
+2,SMC,Peak surge force (N),17.4949
+2,SMC,Peak yaw moment (N m),16.7829
+2,SMC,Control effort (N^2 s),5923.3731
+2,SMC,Time at thrust limit (s),0.0
+2,PID,Surge RMS error (m/s),0.1169
+2,PID,Yaw RMS error (rad/s),0.052
+2,PID,Surge settling time (s),6.68
+2,PID,Yaw settling time (s),5.47
+2,PID,Surge overshoot (%),71.0983
+2,PID,Yaw overshoot (%),173.0676
+2,PID,Final surge error (m/s),-0.0
+2,PID,Final yaw error (rad/s),0.0
+2,PID,Peak surge force (N),17.4949
+2,PID,Peak yaw moment (N m),8.3098
+2,PID,Control effort (N^2 s),5488.4808
+2,PID,Time at thrust limit (s),0.0
+3,SMC,Surge RMS error (m/s),0.5014
+3,SMC,Yaw RMS error (rad/s),0.0713
+3,SMC,Surge settling time (s),1.66
+3,SMC,Yaw settling time (s),0.42
+3,SMC,Surge overshoot (%),0.0
+3,SMC,Yaw overshoot (%),0.0
+3,SMC,Final surge error (m/s),-0.0
+3,SMC,Final yaw error (rad/s),0.0
+3,SMC,Peak surge force (N),55.2878
+3,SMC,Peak yaw moment (N m),33.4676
+3,SMC,Control effort (N^2 s),8226.9032
+3,SMC,Time at thrust limit (s),0.365
+3,PID,Surge RMS error (m/s),0.4462
+3,PID,Yaw RMS error (rad/s),0.1122
+3,PID,Surge settling time (s),5.71
+3,PID,Yaw settling time (s),4.57
+3,PID,Surge overshoot (%),8.7794
+3,PID,Yaw overshoot (%),29.1368
+3,PID,Final surge error (m/s),0.0
+3,PID,Final yaw error (rad/s),-0.0
+3,PID,Peak surge force (N),62.9263
+3,PID,Peak yaw moment (N m),15.9765
+3,PID,Control effort (N^2 s),9826.0139
+3,PID,Time at thrust limit (s),0.0
