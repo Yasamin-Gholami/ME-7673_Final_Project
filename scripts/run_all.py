@@ -1,4 +1,4 @@
-"""Run every experiment and regenerate all figures and tables (about 1 minute)."""
+"""Run every experiment and regenerate all figures and tables."""
 import subprocess
 import sys
 from pathlib import Path
