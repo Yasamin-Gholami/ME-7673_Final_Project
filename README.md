@@ -76,6 +76,16 @@ Constant thrust of 10 N and 3 N·m, no controller. $`x`$, $`y`$ and $`\psi`$ onl
 - **Linearization:** all 9 eigenvalues of the Jacobian have negative real parts (slowest $`-1.10\pm0.41j`$; heave, roll and pitch around $`-2.1\pm8.2j`$, $`-2.4\pm7.7j`$, $`-2.4\pm5.6j`$), so the equilibrium is locally stable.
 - **Lyapunov:** solving $`A^TP+PA=-I`$ gives $`P`$ with eigenvalues between 0.078 and 13.2, all positive. So $`V=e^TPe`$ is a Lyapunov function and the equilibrium is **locally exponentially stable**. The result is local because the restoring forces contain $`\sin\phi`$ and $`\sin\theta`$.
 
+To check the result in simulation, the boat is started from three different conditions:
+
+| | Case 1 | Case 2 | Case 3 |
+|---|---|---|---|
+| $`u, v, r`$ | 0, 0, 0 | 2 m/s, 0.5 m/s, 0.5 rad/s | −2 m/s, −1 m/s, −0.5 rad/s |
+| Heave $`z`$ | 0 | 3 cm down | 3 cm up |
+| Roll $`\phi`$, pitch $`\theta`$ | 0, 0 | 0.2 rad, 0.05 rad | −0.2 rad, −0.05 rad |
+
+All three settle to the same equilibrium.
+
 <p align="center"><img src="results/figures/1_open_loop.png" width="850"></p>
 
 ## 5. Sliding mode controller
