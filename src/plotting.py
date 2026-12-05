@@ -1,5 +1,4 @@
-"""Plot style: big fonts, thick lines, colour-blind-safe colours,
-different line styles so SMC and PID are clear even in black and white."""
+
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
