@@ -251,10 +251,10 @@ Both reach the target. SMC still has no overshoot.
 Requires Python 3.13 with NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8.
 
 ```bash
-git clone https://github.com/Yasamin-Gholami/Advanced-Control-Final-Project-Fall-2026.git
-cd Advanced-Control-Final-Project-Fall-2026
+git clone https://github.com/Yasamin-Gholami/ME-7673_Final_Project.git
+cd ME-7673_Final_Project
 pip install -r requirements.txt
-python scripts/run_all.py      # about 3.5 minutes, recreates all figures and tables
+python scripts/run_all.py      
 ```
 
 ```
